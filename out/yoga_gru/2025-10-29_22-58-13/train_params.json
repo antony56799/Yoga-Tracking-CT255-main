@@ -1,0 +1,9 @@
+{
+  "cmd": "train",
+  "csv_dir": "data/csv",
+  "out_dir": "out",
+  "exp_name": "yoga_gru",
+  "seq_len": 30,
+  "epochs": 20,
+  "batch_size": 64,
+  "func": 

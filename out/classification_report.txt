@@ -1,0 +1,11 @@
+              precision    recall  f1-score   support
+
+   Bhujasana     1.0000    1.0000    1.0000      1714
+  Padamasana     1.0000    1.0000    1.0000      2643
+    Tadasana     0.9971    0.9705    0.9836      2135
+   Trikasana     0.9913    0.9977    0.9945      2616
+ Vrikshasana     0.9681    1.0000    0.9838      1214
+
+    accuracy                         0.9933     10322
+   macro avg     0.9913    0.9936    0.9924     10322
+weighted avg     0.9934    0.9933    0.9933     10322

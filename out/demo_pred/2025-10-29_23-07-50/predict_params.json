@@ -1,0 +1,7 @@
+{
+  "csv_dir": "data/csv",
+  "video_path": "D:\\ct255\\Yoga-Tracking-CT255-main\\data\\raw\\dataset\\test\\Trikasana\\video 12.mp4",
+  "overlay": true,
+  "show_window": false,
+  "resolved_out_dir": "out\\demo_pred\\2025-10-29_23-07-50"
+}
